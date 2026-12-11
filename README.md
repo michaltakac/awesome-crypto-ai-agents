@@ -51,6 +51,7 @@ This list emphasizes platforms and protocols where agents earn, spend, and coord
 * [0xGasless AgentKit](https://docs.0xgasless.com/intro) - Developer toolkit for fully autonomous on‑chain interactions (transfers, swaps, token deployments).
 * [ElizaOS](https://github.com/ai16z/eliza) - Web3‑friendly agent OS used widely for social/on‑chain agents; integrates wallets & EVM/Solana actions. Accompanying arXiv paper describes the system.
 * [OpenAgent (Open Network)](https://docs.open.network/guide/openstack/openagent) - Framework with “executors” for DeFi, tokens, social and web data; web3‑native agents.
+* [Slay Money](https://www.slay.money/ai) - Prediction-market API and remote MCP server that lets AI agents search, quote and trade Polymarket and Hyperliquid HIP-4 markets, with $1,000 of practice money before using real funds.
 
 ## Verifiable inference, AI oracles & model runtimes
 
