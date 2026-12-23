@@ -77,6 +77,7 @@ This list emphasizes platforms and protocols where agents earn, spend, and coord
 
 * [World ID (Worldcoin)](https://worldcoin.org/world-id) - Proof‑of‑personhood for human–agent gating; real‑world expansion covered broadly in 2025. ([The Washington Post][39])
 * [Human Passport (Gitcoin Passport)](https://passport.human.tech/) - Attestation‑based identity with model‑assisted Sybil detection; widely used across web3. ([Human Passport][40])
+* [Blazar Bot Chain](https://github.com/cannergtfo-commits/blazar-bot-chain) - Open-source post-quantum proof-of-work L1 in Rust with a native agents registry (self-asserted on-chain agent profiles), session keys with consensus-enforced spend caps, WASM contracts, and a local MCP server in the node. ([agents registry](https://github.com/cannergtfo-commits/blazar-bot-chain/blob/main/docs/NATIVE-MODULES.md), [agent guide](https://github.com/cannergtfo-commits/blazar-bot-chain/blob/main/AGENTS.md))
 
 ## Analytics & indexing for agent economies
 
