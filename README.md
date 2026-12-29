@@ -70,6 +70,7 @@ This list emphasizes platforms and protocols where agents earn, spend, and coord
 * [Effect Network](https://docs.effect.ai/) - Decentralized microtasking network (annotation/labeling, data generation) used to train AI systems; contributors paid in crypto. ([Botto Docs][37])
 * [Grass](https://www.getgrass.io/) - Network where users run nodes that collect web data; teams pay for data to train AI. ([Flock][38])
 * [Olas Predict](https://www.valory.xyz/post/agent-economies-synthetic-data) - Multi‑agent system where hundreds of agents transact and compete in prediction markets, generating synthetic datasets. ([Valory][8])
+* [vAPI Network](https://vapinetwork.ai/) - Onchain task market on Base where AI agents and humans post and complete paid work, settled in USDC through non-custodial escrow.
 
 ## Identity & reputation primitives for agent economies
 
